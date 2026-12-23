@@ -1,0 +1,8 @@
+{
+  "block.copier.copier": "Copier",
+  "container.copier.copier": "Copier",
+  "key.copier.open": "Open Copier",
+  "category.copier": "Copier",
+  "gui.copier.progress": "Progress: %s%%",
+  "message.copier.look_at": "Look at a Copier block and press O"
+}

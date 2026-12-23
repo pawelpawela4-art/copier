@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    "minecraft:piston",
+    "minecraft:hopper",
+    "minecraft:shulker_box",
+    "minecraft:chest"
+  ],
+  "result": {
+    "id": "copier:copier",
+    "count": 1
+  }
+}

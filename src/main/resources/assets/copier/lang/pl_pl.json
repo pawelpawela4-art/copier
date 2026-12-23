@@ -1,0 +1,8 @@
+{
+  "block.copier.copier": "Kopiarka",
+  "container.copier.copier": "Kopiarka",
+  "key.copier.open": "Otwórz kopiarkę",
+  "category.copier": "Kopiarka",
+  "gui.copier.progress": "Postęp: %s%%",
+  "message.copier.look_at": "Spójrz na kopiarkę i naciśnij O"
+}
